@@ -23,3 +23,7 @@ For service details, read the [public documentation](https://tasmanian.cloud/doc
 This organisation contains public infrastructure tools and forks of open-source projects we work with. Each repository identifies its purpose and licence.
 
 Tasmanian Cloud is part of TWN Group. For help with your business systems, visit [TWN Systems](https://twn.systems/). For tools that make information easier to use, visit [Ptyktos](https://github.com/Ptyktos).
+
+## AI agent integrations
+
+Use the [public agent entry points](AGENTS.md), [Agent Plugins manifest](plugin.json), [portable MCP configuration](mcp.json) and [optional workflow skills](skills/) for source-backed documentation and hosting planning. The Streamable HTTP endpoint is `https://tasmanian.cloud/api/mcp` and serves public documentation only, not account access. For Claude Code use the provided `.mcp.json` or `claude mcp add --transport http tasmanian-cloud-docs https://tasmanian.cloud/api/mcp`; for Cursor use the provided `.cursor/mcp.json`. Review the files and follow your client’s installation/permission prompts. No credentials or paid operations are included. For current public prices, see https://tasmanian.cloud/pricing/.
