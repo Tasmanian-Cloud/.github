@@ -1,0 +1,8 @@
+{
+  "name": "tasmanian-cloud-docs",
+  "displayName": "Tasmanian Cloud docs",
+  "version": "0.1.0",
+  "description": "Read-only public documentation MCP and workflow skills. No account access, automatic actions or embedded credentials.",
+  "homepage": "https://tasmanian.cloud",
+  "repository": "https://github.com/Tasmanian-Cloud/.github"
+}

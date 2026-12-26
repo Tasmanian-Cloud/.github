@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tasmanian-cloud-docs": {
+      "url": "https://tasmanian.cloud/api/mcp"
+    }
+  }
+}
