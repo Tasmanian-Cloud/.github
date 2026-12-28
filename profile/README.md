@@ -1,29 +1,36 @@
-# Tasmanian Cloud
+# tasmanian.cloud
 
-Hosting is hard to trust when you cannot tell where your data lives or who to call when something breaks. We are building a place to run your software and store your files in Tasmania with local support.
+**Bring your next app closer to home.**
 
-## Keep your software and data closer to home
+We're building an Australian-owned cloud in Launceston, lutruwita (Tasmania). Choose compute for your apps, S3-compatible storage for your files, and a local team to help you plan the move.
 
-You need somewhere to run the systems your business depends on. You also need to know who operates them and where your information is stored.
+[Plan your workload](https://tasmanian.cloud/start/) · [Explore pricing](https://tasmanian.cloud/pricing/) · [Request beta access](https://tasmanian.cloud/waitlist)
 
-Tasmanian Cloud is Australian-owned and based in Launceston. Our hosting focuses on:
+Hosting is in private beta. You can explore the catalogue and estimate costs without an account. Capacity, access and support arrangements are confirmed with our team before deployment.
 
-- **Servers for your software.** Run a website or business application on a virtual server.
-- **Storage for your files.** Store files and backups using tools that support S3-compatible storage.
-- **Local support.** Talk to the team responsible for the service.
+## Build with your own tools
 
-## Join the private beta waitlist
+Whether you're a developer or an AI agent, you can explore our public documentation, service catalogue and published prices before requesting hosting.
 
-We are taking registrations for the private beta. [Join the waitlist](https://tasmanian.cloud/waitlist) for launch updates and early access information.
+- [Developer documentation](https://tasmanian.cloud/docs/developers/)
+- [Public API reference](https://tasmanian.cloud/public-site-api.openapi.json)
+- [Official AI agent integrations and skills](https://github.com/Tasmanian-Cloud/.github#ai-agent-integrations)
 
-For service details, read the [public documentation](https://tasmanian.cloud/docs). To discuss your hosting needs, [email hello@tasmanian.cloud](mailto:hello@tasmanian.cloud).
+The public API and documentation MCP are read-only. Account access and provisioning are separate private-beta services.
 
-## Our work on GitHub
+## Open source is part of how we build
 
-This organisation contains public infrastructure tools and forks of open-source projects we work with. Each repository identifies its purpose and licence.
+Explore a few of the public projects and upstream forks we work with:
 
-Tasmanian Cloud is part of TWN Group Pty Ltd ABN 78 690 582 275 · ACN 690 582 275. For tools that make information easier to use, visit [Webfold](https://github.com/webfold-ai).
+- [s3chaos](https://github.com/Tasmanian-Cloud/s3chaos): object storage compatibility and recovery testing.
+- [open-compute](https://github.com/Tasmanian-Cloud/open-compute): a self-hosted Workers-compatible runtime.
+- [iroh-doctor](https://github.com/Tasmanian-Cloud/iroh-doctor): network diagnostics.
+- [rotel](https://github.com/Tasmanian-Cloud/rotel): resource-efficient OpenTelemetry collection.
 
-## Official AI agent resources
+See each repository for its licence, upstream authors and development status. Our sister project [Webfold](https://github.com/webfold-ai) builds tools for working with information.
 
-Find the [public agent setup, read-only documentation MCP, and workflow skills](https://github.com/Tasmanian-Cloud/.github#ai-agent-integrations). They do not provide access to customer resources or perform provisioning.
+## Say hello
+
+[hello@tasmanian.cloud](mailto:hello@tasmanian.cloud) · [Website](https://tasmanian.cloud/) · [Documentation](https://tasmanian.cloud/docs/)
+
+Operated by TWN Group Pty Ltd · ABN 78 690 582 275 · ACN 690 582 275.
