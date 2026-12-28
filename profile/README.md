@@ -22,7 +22,7 @@ For service details, read the [public documentation](https://tasmanian.cloud/doc
 
 This organisation contains public infrastructure tools and forks of open-source projects we work with. Each repository identifies its purpose and licence.
 
-Tasmanian Cloud is part of TWN Group. For help with your business systems, visit [TWN Systems](https://twn.systems/). For tools that make information easier to use, visit [Ptyktos](https://github.com/Ptyktos).
+Tasmanian Cloud is part of TWN Group. For help with your business systems, visit [TWN Systems](https://twn.systems/). For tools that make information easier to use, visit [Webfold](https://github.com/webfold-ai).
 
 ## Official AI agent resources
 
